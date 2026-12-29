@@ -135,7 +135,7 @@ without waiting for an iconex update, run this in your project:
 
 ```sh
 mix iconex.download lucide                  # latest lucide-static
-mix iconex.download carbon --version 11.92.0
+mix iconex.download carbon --version 11.94.0
 ```
 
 It writes `priv/iconex/SET.json` and prints the config line that points iconex

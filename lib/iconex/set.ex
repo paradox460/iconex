@@ -12,7 +12,7 @@ defmodule Iconex.Set do
   `mix iconex.download SET` fetches a set's upstream data and writes it in a
   normalized form shared by every set:
 
-      {"set": "lucide", "version": "1.47.0",
+      {"set": "lucide", "version": "1.96.0",
        "icons": {"house": {"viewBox": "0 0 24 24",
                            "nodes": [["path", {"d": "..."}], ...]}}}
 
